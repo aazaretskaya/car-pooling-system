@@ -1,0 +1,2 @@
+booking_id,amount,payment_method,payment_status,transaction_id,payer_id,recipient_id
+1,3001.00,card,completed,TRXCSV001,2,1

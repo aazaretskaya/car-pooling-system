@@ -1,0 +1,2 @@
+trip_id,passenger_id,seats_booked,total_price,booking_status,special_requests
+9999,9999,20,-500,invalid_status,

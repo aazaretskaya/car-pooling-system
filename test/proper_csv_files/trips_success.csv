@@ -1,0 +1,2 @@
+driver_id,car_id,start_address_id,end_address_id,departure_time,estimated_arrival_time,price_per_seat,available_seats,total_seats,trip_status,description,rules
+1,1,1,2,2025-12-27 16:04:39,2025-12-27 20:04:39,1500.50,4,4,scheduled,Тестовая поездка Москва - СПб,Не курить

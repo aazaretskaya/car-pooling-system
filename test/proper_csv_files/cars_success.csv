@@ -1,0 +1,3 @@
+user_id,make,model,year,license_plate,color,capacity,comfort_level,is_active
+1,Toyota,Camry,2020,CSV001,Black,5,comfort,true
+2,Honda,Accord,2021,CSV002,White,4,economy,true

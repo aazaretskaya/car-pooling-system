@@ -1,0 +1,2 @@
+username,email,password_hash,phone,is_driver,is_active
+,invalid_email,,не номер,maybe,true

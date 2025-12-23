@@ -1,0 +1,4 @@
+username,email,password_hash,phone,is_driver,is_active
+csv_user1,csv1@example.com,$2b$12$csvtest1,+79161111111,true,true
+csv_user2,csv2@example.com,$2b$12$csvtest2,+79162222222,false,true
+csv_user3,csv3@example.com,$2b$12$csvtest3,+79163333333,true,true

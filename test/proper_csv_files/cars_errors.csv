@@ -1,0 +1,2 @@
+user_id,make,model,year,license_plate,color,capacity,comfort_level,is_active
+9999,Invalid,Car,1800,CSV999,Black,20,invalid,true

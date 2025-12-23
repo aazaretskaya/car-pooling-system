@@ -1,0 +1,2 @@
+user_id,address_type,country,city,street,building,apartment,postal_code,latitude,longitude,is_default
+9999,invalid,,,,1,10,invalid,200,500,maybe

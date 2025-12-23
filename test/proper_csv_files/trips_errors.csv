@@ -1,0 +1,2 @@
+driver_id,car_id,start_address_id,end_address_id,departure_time,estimated_arrival_time,price_per_seat,available_seats,total_seats,trip_status,description,rules
+9999,9999,1,1,не дата,2025-12-27 20:04:39,-100,20,20,invalid,Тест,

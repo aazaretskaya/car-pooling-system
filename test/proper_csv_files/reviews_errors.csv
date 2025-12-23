@@ -1,0 +1,2 @@
+trip_id,reviewer_id,reviewed_user_id,role,rating,comment,is_anonymous
+9999,9999,9999,invalid_role,10,Тест,maybe

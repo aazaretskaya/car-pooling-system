@@ -1,0 +1,3 @@
+user_id,address_type,country,city,street,building,apartment,postal_code,latitude,longitude,is_default
+1,home,Россия,Москва,ул. Тестовая,1,10,101001,55.7558,37.6173,true
+2,work,Россия,Санкт-Петербург,ул. Примерная,2,20,190001,59.9343,30.3351,false

@@ -1,0 +1,2 @@
+trip_id,reviewer_id,reviewed_user_id,role,rating,comment,is_anonymous
+1,2,1,driver,5,Отличная тестовая поездка!,false
